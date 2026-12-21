@@ -1,0 +1,2 @@
+# storefront-assets
+static assets
